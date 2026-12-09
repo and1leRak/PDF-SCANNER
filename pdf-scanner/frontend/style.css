@@ -1,0 +1,182 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f9;
+    min-height: 100vh;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 25px;
+}
+
+.scanner-container {
+    width: 100%;
+    max-width: 700px;
+
+    background: white;
+    padding: 40px;
+
+    border-radius: 14px;
+
+    box-shadow: 0 10px 35px rgba(0,0,0,0.06);
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.header h1 {
+    font-size: 30px;
+    margin-bottom: 10px;
+    color: #171717;
+}
+
+.header p {
+    color: #777;
+    font-size: 14px;
+}
+
+.upload-area {
+    border: 2px dashed #cbd5e1;
+    border-radius: 12px;
+
+    padding: 45px 20px;
+
+    text-align: center;
+    background: #fafafa;
+}
+
+.upload-area label {
+    cursor: pointer;
+}
+
+.upload-icon {
+    font-size: 45px;
+    margin-bottom: 15px;
+}
+
+.upload-area h2 {
+    font-size: 19px;
+}
+
+.upload-area p {
+    color: #777;
+    margin: 12px 0 20px;
+}
+
+#fileInput {
+    display: none;
+}
+
+.upload-button {
+    display: inline-block;
+
+    background: #171717;
+    color: white;
+
+    padding: 13px 22px;
+    border-radius: 7px;
+
+    font-size: 14px;
+}
+
+.preview-section {
+    margin-top: 30px;
+}
+
+.preview-section h3 {
+    font-size: 16px;
+    margin-bottom: 15px;
+}
+
+.preview-container {
+    background: #f8fafc;
+    border: 1px solid #e5e7eb;
+    border-radius: 10px;
+
+    min-height: 200px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+#preview {
+    max-width: 100%;
+    max-height: 400px;
+    object-fit: contain;
+}
+
+#emptyMessage {
+    color: #999;
+    font-size: 13px;
+    text-align: center;
+}
+
+.action-section {
+    margin-top: 25px;
+    text-align: center;
+}
+
+button,
+#downloadButton {
+    display: inline-block;
+
+    background: #171717;
+    color: white;
+
+    padding: 14px 25px;
+
+    border: none;
+    border-radius: 7px;
+
+    font-size: 14px;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+#status {
+    color: #777;
+    margin: 20px 0;
+    font-size: 13px;
+}
+
+#downloadButton {
+    background: #166534;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+@media (max-width: 600px) {
+
+    .scanner-container {
+        padding: 25px 18px;
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+
+    .upload-area {
+        padding: 35px 15px;
+    }
+
+}
