@@ -1,6 +1,11 @@
 import os
 import uuid
+import flet as ft
 
+def main(page: ft.Page):
+    page.title = "PDF Scanner"
+
+ft.run(main)
 from flask import Flask, request, jsonify
 from flask import send_file, send_from_directory
 from flask_cors import CORS
